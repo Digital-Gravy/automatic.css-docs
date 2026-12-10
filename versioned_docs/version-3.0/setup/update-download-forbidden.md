@@ -46,4 +46,4 @@ From then on, updates install automatically again.
 
 ## Still “Forbidden” after the update? {#still-forbidden}
 
-If the download still fails on 3.3.9 or later, contact [support](https://automaticcss.com/support). Include the full error message. If the message names a Cloudflare Ray ID, include that ID as well: it lets us find the blocked request.
+If the download still fails on 3.3.9 or later, post in the [bug reports category of the community](https://community.automaticcss.com/c/bug-reports-acss/). Include the full error message. If the message names a Cloudflare Ray ID, include that ID as well: it lets us find the blocked request.
